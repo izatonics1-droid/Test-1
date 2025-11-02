@@ -1,0 +1,5 @@
+{
+  "name": "Ledger Live Crypto Wallet",
+  "description": "A self-custody crypto wallet to view your portfolio, manage assets, explore the market, and interact with DeFi applications. This application uses mock data and does not connect to a real blockchain.",
+  "requestFramePermissions": []
+}
